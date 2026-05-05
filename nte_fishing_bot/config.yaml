@@ -1,0 +1,36 @@
+debug: true
+
+thresholds:
+  f_prompt: 0.80
+  bite_prompt: 0.80
+  caught_screen: 0.80
+
+hsv:
+  green:
+    lower: [35, 60, 60]
+    upper: [90, 255, 255]
+  yellow:
+    lower: [18, 120, 120]
+    upper: [40, 255, 255]
+
+roi:
+  use_fullscreen_for_templates: false
+  f_prompt: {x: 700, y: 350, w: 520, h: 420}
+  bite_prompt: {x: 480, y: 240, w: 960, h: 420}
+  caught_screen: {x: 420, y: 180, w: 1080, h: 720}
+  tension_bar: {x: 560, y: 90, w: 800, h: 220}
+
+loop:
+  loop_delay: 0.03
+  action_cooldown: 0.35
+  key_press_duration: 0.06
+  pre_f_delay_min: 0.05
+  pre_f_delay_max: 0.15
+  stuck_release_timeout: 1.2
+
+control:
+  deadzone_px: 12
+  max_error_to_hold: 240
+
+logging:
+  throttle_sec: 0.35
